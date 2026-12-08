@@ -4,7 +4,7 @@
    una versione nuova. Non serve cambiare questo file a ogni rilascio. */
 const CACHE = 'hift-app';
 const ASSETS = [
-  './', './index.html', './aggiornamenti.js', './hift-method-core.js', './progressi-core.js', './programma-core.js', './analisi-core.js', './registro-core.js', './manifest.json',
+  './', './index.html', './schede.html', './aggiornamenti.js', './hift-method-core.js', './progressi-core.js', './programma-core.js', './analisi-core.js', './registro-core.js', './manifest.json',
   './icons/logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon-32.png', './icons/apple-touch-icon.png'
 ];
 
@@ -40,9 +40,21 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.pathname.endsWith('version.json')) return; // controllo aggiornamenti: sempre dalla rete
 
+  // Dati delle schede (dati/*.json, backup/): prima la rete, offline la copia salvata
+  if (url.origin === self.location.origin && /\/(dati|backup)\//.test(url.pathname)) {
+    e.respondWith(fromNetwork(req).then(res => res.ok ? res : caches.match(req).then(hit => hit || res)).catch(() => caches.match(req)));
+    return;
+  }
+
   // Archivio esercizi: prima la rete (così un archivio aggiornato arriva subito), offline la copia salvata
   if (url.origin === self.location.origin && (url.pathname.endsWith('archivio-esercizi.json'))) {
     e.respondWith(fromNetwork(req).then(res => res.ok ? res : caches.match(req).then(hit => hit || res)).catch(() => caches.match(req)));
+    return;
+  }
+
+  // Pagina Schede: prima la rete (i dati cambiano), offline la copia salvata
+  if (url.origin === self.location.origin && url.pathname.endsWith('schede.html')) {
+    e.respondWith(fromNetwork(req).catch(() => caches.match(req, { ignoreSearch: true })));
     return;
   }
 

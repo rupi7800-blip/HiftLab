@@ -1,0 +1,47 @@
+name: Pubblica scheda
+
+on:
+  push:
+    branches: [main]
+    paths: ["inbox/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: pubblica-scheda
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Elabora le schede in inbox
+        id: elabora
+        run: |
+          set +e
+          ls inbox/*.json >/dev/null 2>&1 || { echo "Nessuna scheda da elaborare."; exit 0; }
+          node tools/pubblica.js --inbox 2>&1 | tee esito.txt
+          echo "codice=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+          { echo '```'; cat esito.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rm -f esito.txt
+      - name: Salva sul sito
+        run: |
+          git config user.name "HIFT Lab schede"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "Niente da salvare."; exit 0; }
+          git commit -m "Pubblica schede da inbox"
+          git pull --rebase origin main
+          git push
+      - name: Aggiorna il sito
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
+      - name: Segna come fallito se c'erano errori
+        if: steps.elabora.outputs.codice != '' && steps.elabora.outputs.codice != '0'
+        run: exit 1

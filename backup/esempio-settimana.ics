@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HIFT Lab//Programma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni
+BEGIN:VEVENT
+UID:esempio-settimana-1-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261214T180000
+DTEND:20261214T184000
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 1
+DESCRIPTION:Carico · durata stimata 40 min\n1. Squat con fermo in basso: 4
+  × 6–12 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 8–12 · rec 90" · RIR 2\n3. Nuotatore: 4 × 6–12 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 30" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-1-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261216T180000
+DTEND:20261216T184000
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 1
+DESCRIPTION:Carico · durata stimata 40 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 8–10 · rec 90" · RIR 2\n2. Pike push-up con eccentrica le
+ nta: 4 × 6–12 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 6
+ –12 · rec 90" · RIR 2\n4. RKC plank: 4 × 30" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-1-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261218T180000
+DTEND:20261218T184100
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 1
+DESCRIPTION:Carico · durata stimata 41 min\n1. Affondo camminato: 4 × 6
+ –12 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 6–1
+ 2 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 6–12 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 40" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-2-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261221T180000
+DTEND:20261221T184100
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 2
+DESCRIPTION:Carico · durata stimata 41 min\n1. Squat con fermo in basso: 4
+  × 7–13 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 9–13 · rec 90" · RIR 2\n3. Nuotatore: 4 × 7–13 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 35" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-2-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261223T180000
+DTEND:20261223T184100
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 2
+DESCRIPTION:Carico · durata stimata 41 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 9–11 · rec 90" · RIR 2\n2. Pike push-up con eccentrica le
+ nta: 4 × 7–13 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 7
+ –13 · rec 90" · RIR 2\n4. RKC plank: 4 × 35" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-2-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261225T180000
+DTEND:20261225T184200
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 2
+DESCRIPTION:Carico · durata stimata 42 min\n1. Affondo camminato: 4 × 7
+ –13 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 7–1
+ 3 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 7–13 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 45" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-3-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261228T180000
+DTEND:20261228T184200
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 3
+DESCRIPTION:Carico · durata stimata 42 min\n1. Squat con fermo in basso: 4
+  × 8–14 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 10–14 · rec 90" · RIR 2\n3. Nuotatore: 4 × 8–14 · rec 90" · RI
+ R 2\n4. Hollow body hold: 4 × 40" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-3-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20261230T180000
+DTEND:20261230T184200
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 3
+DESCRIPTION:Carico · durata stimata 42 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 10–12 · rec 90" · RIR 2\n2. Pike push-up con eccentrica l
+ enta: 4 × 8–14 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 8
+ –14 · rec 90" · RIR 2\n4. RKC plank: 4 × 40" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-3-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270101T180000
+DTEND:20270101T184300
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 3
+DESCRIPTION:Carico · durata stimata 43 min\n1. Affondo camminato: 4 × 8
+ –14 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 8–1
+ 4 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 8–14 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 50" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-4-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270104T180000
+DTEND:20270104T182400
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 4 (scarico)
+DESCRIPTION:Scarico · durata stimata 24 min\n1. Squat con fermo in basso: 
+ 2 × 7–13 · rec 90" · RIR 4\n2. Push-up declinato (piedi rialzati): 2 
+ × 9–13 · rec 90" · RIR 4\n3. Nuotatore: 2 × 7–13 · rec 90" · RIR
+  4\n4. Hollow body hold: 2 × 35" · rec 90" · RIR 4
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-4-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270106T180000
+DTEND:20270106T182300
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 4 (scarico)
+DESCRIPTION:Scarico · durata stimata 23 min\n1. Stacco a una gamba a corpo
+  libero: 2 × 9–11 · rec 90" · RIR 4\n2. Pike push-up con eccentrica l
+ enta: 2 × 7–13 · rec 90" · RIR 4\n3. Angelo nella neve prono: 2 × 7
+ –13 · rec 90" · RIR 4\n4. RKC plank: 2 × 35" · rec 90" · RIR 4
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-4-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270108T180000
+DTEND:20270108T182400
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 4 (scarico)
+DESCRIPTION:Scarico · durata stimata 24 min\n1. Affondo camminato: 2 × 7
+ –13 · rec 90" · RIR 4\n2. Push-up diamante (presa stretta): 2 × 7–1
+ 3 · rec 90" · RIR 4\n3. Ponte a una gamba: 2 × 7–13 · rec 90" · RIR
+  4\n4. Hollow body hold: 2 × 45" · rec 90" · RIR 4
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-5-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270111T180000
+DTEND:20270111T184400
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 5
+DESCRIPTION:Carico · durata stimata 44 min\n1. Squat con fermo in basso: 4
+  × 9–15 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 11–15 · rec 90" · RIR 2\n3. Nuotatore: 4 × 9–15 · rec 90" · RI
+ R 2\n4. Hollow body hold: 4 × 45" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-5-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270113T180000
+DTEND:20270113T184300
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 5
+DESCRIPTION:Carico · durata stimata 43 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 11–13 · rec 90" · RIR 2\n2. Pike push-up con eccentrica l
+ enta: 4 × 9–15 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 9
+ –15 · rec 90" · RIR 2\n4. RKC plank: 4 × 45" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-5-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270115T180000
+DTEND:20270115T184400
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 5
+DESCRIPTION:Carico · durata stimata 44 min\n1. Affondo camminato: 4 × 9
+ –15 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 9–1
+ 5 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 9–15 · rec 90" · RIR
+  2\n4. Hollow body hold: 4 × 55" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-6-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270118T180000
+DTEND:20270118T184500
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 6
+DESCRIPTION:Carico · durata stimata 45 min\n1. Squat con fermo in basso: 4
+  × 10–16 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 12–16 · rec 90" · RIR 2\n3. Nuotatore: 4 × 10–16 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 50" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-6-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270120T180000
+DTEND:20270120T184400
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 6
+DESCRIPTION:Carico · durata stimata 44 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 12–14 · rec 90" · RIR 2\n2. Pike push-up con eccentrica l
+ enta: 4 × 10–16 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 1
+ 0–16 · rec 90" · RIR 2\n4. RKC plank: 4 × 50" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-6-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270122T180000
+DTEND:20270122T184500
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 6
+DESCRIPTION:Carico · durata stimata 45 min\n1. Affondo camminato: 4 × 10
+ –16 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 10–
+ 16 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 10–16 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 60" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-7-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270125T180000
+DTEND:20270125T184600
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 7
+DESCRIPTION:Carico · durata stimata 46 min\n1. Squat con fermo in basso: 4
+  × 11–17 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 13–17 · rec 90" · RIR 2\n3. Nuotatore: 4 × 11–17 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 55" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-7-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270127T180000
+DTEND:20270127T184500
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 7
+DESCRIPTION:Carico · durata stimata 45 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 13–15 · rec 90" · RIR 2\n2. Pike push-up con eccentrica l
+ enta: 4 × 11–17 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 1
+ 1–17 · rec 90" · RIR 2\n4. RKC plank: 4 × 55" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-7-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270129T180000
+DTEND:20270129T184600
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 7
+DESCRIPTION:Carico · durata stimata 46 min\n1. Affondo camminato: 4 × 11
+ –17 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 11–
+ 17 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 11–17 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 65" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-8-mxee9bv03s5ci@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270201T180000
+DTEND:20270201T184600
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno A
+  · sett. 8
+DESCRIPTION:Carico · durata stimata 46 min\n1. Squat con fermo in basso: 4
+  × 11–17 · rec 90" · RIR 2\n2. Push-up declinato (piedi rialzati): 4 
+ × 13–17 · rec 90" · RIR 2\n3. Nuotatore: 4 × 11–17 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 60" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-8-mxee9bv1plcif@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270203T180000
+DTEND:20270203T184600
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno B
+  · sett. 8
+DESCRIPTION:Carico · durata stimata 46 min\n1. Stacco a una gamba a corpo 
+ libero: 4 × 14–16 · rec 90" · RIR 2\n2. Pike push-up con eccentrica l
+ enta: 4 × 11–17 · rec 90" · RIR 2\n3. Angelo nella neve prono: 4 × 1
+ 1–17 · rec 90" · RIR 2\n4. RKC plank: 4 × 60" · rec 90" · RIR 2
+END:VEVENT
+BEGIN:VEVENT
+UID:esempio-settimana-8-mxee9bv15y237@hift.app
+DTSTAMP:20261208T074503Z
+DTSTART:20270205T180000
+DTEND:20270205T184700
+SUMMARY:Scheda di esempio: ipertrofia a corpo libero\, 3 giorni · Giorno C
+  · sett. 8
+DESCRIPTION:Carico · durata stimata 47 min\n1. Affondo camminato: 4 × 11
+ –17 · rec 90" · RIR 2\n2. Push-up diamante (presa stretta): 4 × 11–
+ 17 · rec 90" · RIR 2\n3. Ponte a una gamba: 4 × 11–17 · rec 90" · R
+ IR 2\n4. Hollow body hold: 4 × 70" · rec 90" · RIR 2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,2427 @@
+{
+ "formato": "hift-scheda",
+ "versione": 1,
+ "id": "esempio-settimana",
+ "titolo": "Scheda di esempio: ipertrofia a corpo libero, 3 giorni",
+ "atleta": {
+  "id": "esempio",
+  "nome": "Atleta di esempio"
+ },
+ "obiettivo": "ipertrofia",
+ "livello": 2,
+ "inizio": "2026-12-14",
+ "settimane": 8,
+ "modello": "lineare",
+ "scarico": 4,
+ "note": "Esempio del formato: serve solo a mostrare il sito. Eliminalo quando carichi le schede vere.",
+ "programma": {
+  "v": 1,
+  "id": "esempio-settimana",
+  "nome": "Scheda di esempio: ipertrofia a corpo libero, 3 giorni",
+  "obiettivo": "ipertrofia",
+  "livello": 2,
+  "settimane": 8,
+  "inizio": "2026-12-14",
+  "modello": "lineare",
+  "scarico": 4,
+  "ora": "18:00",
+  "giorni": [
+   {
+    "id": "mxee9bv03s5ci",
+    "wd": 1,
+    "nome": "Giorno A",
+    "esercizi": [
+     {
+      "id": "mxee9bv1resjb",
+      "k": "QUA-003",
+      "nome": "Squat con fermo in basso",
+      "gruppi": [
+       "quadricipiti"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1j26wa",
+      "k": "PET-004",
+      "nome": "Push-up declinato (piedi rialzati)",
+      "gruppi": [
+       "petto"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 8,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1smz8b",
+      "k": "DOR-007",
+      "nome": "Nuotatore",
+      "gruppi": [
+       "dorso"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv15dx7c",
+      "k": "CORE-015",
+      "nome": "Hollow body hold",
+      "gruppi": [
+       "core"
+      ],
+      "unita": "sec",
+      "carico": false,
+      "serie": 4,
+      "ripMin": null,
+      "ripMax": null,
+      "sec": 30,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "mxee9bv1plcif",
+    "wd": 3,
+    "nome": "Giorno B",
+    "esercizi": [
+     {
+      "id": "mxee9bv1rzr0q",
+      "k": "GLU-014",
+      "nome": "Stacco a una gamba a corpo libero",
+      "gruppi": [
+       "glutei"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 8,
+      "ripMax": 10,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1sl0io",
+      "k": "SPA-004",
+      "nome": "Pike push-up con eccentrica lenta",
+      "gruppi": [
+       "spalle"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv153axz",
+      "k": "DOR-008",
+      "nome": "Angelo nella neve prono",
+      "gruppi": [
+       "dorso"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1jvbja",
+      "k": "CORE-019",
+      "nome": "RKC plank",
+      "gruppi": [
+       "core"
+      ],
+      "unita": "sec",
+      "carico": false,
+      "serie": 4,
+      "ripMin": null,
+      "ripMax": null,
+      "sec": 30,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "mxee9bv15y237",
+    "wd": 5,
+    "nome": "Giorno C",
+    "esercizi": [
+     {
+      "id": "mxee9bv117np5",
+      "k": "QUA-008",
+      "nome": "Affondo camminato",
+      "gruppi": [
+       "quadricipiti"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1xsoxm",
+      "k": "PET-006",
+      "nome": "Push-up diamante (presa stretta)",
+      "gruppi": [
+       "petto"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv1g24bk",
+      "k": "GLU-003",
+      "nome": "Ponte a una gamba",
+      "gruppi": [
+       "glutei"
+      ],
+      "unita": "rip",
+      "carico": false,
+      "serie": 4,
+      "ripMin": 6,
+      "ripMax": 12,
+      "sec": null,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     },
+     {
+      "id": "mxee9bv186kl4",
+      "k": "CORE-015",
+      "nome": "Hollow body hold",
+      "gruppi": [
+       "core"
+      ],
+      "unita": "sec",
+      "carico": false,
+      "serie": 4,
+      "ripMin": null,
+      "ripMax": null,
+      "sec": 40,
+      "kg": null,
+      "pct": null,
+      "rec": 90,
+      "rir": 2,
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "fatte": [],
+  "creato": "2026-12-08T07:45:03.561Z",
+  "modificato": "2026-12-08T07:45:03.564Z",
+  "atleta": {
+   "id": "esempio",
+   "nome": "Atleta di esempio"
+  }
+ },
+ "calendario": [
+  {
+   "n": 1,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2026-12-14",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 30,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2026-12-16",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 10,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 30,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2026-12-18",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 6,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 40,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2026-12-21",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 35,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2026-12-23",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 11,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 35,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2026-12-25",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 45,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2026-12-28",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 40,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2026-12-30",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 12,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 40,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-01-01",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 8,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 50,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "scarico": true,
+   "fase": "Scarico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2027-01-04",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 9,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 2,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 35,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2027-01-06",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 9,
+       "ripMax": 11,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 2,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 35,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-01-08",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 2,
+       "ripMin": 7,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 2,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 45,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 4,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2027-01-11",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 45,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2027-01-13",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 13,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 45,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-01-15",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 9,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 55,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2027-01-18",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 12,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 50,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2027-01-20",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 12,
+       "ripMax": 14,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 50,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-01-22",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 10,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 60,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2027-01-25",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 13,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 55,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2027-01-27",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 13,
+       "ripMax": 15,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 55,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-01-29",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 65,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "scarico": false,
+   "fase": "Carico",
+   "giorni": [
+    {
+     "id": "mxee9bv03s5ci",
+     "nome": "Giorno A",
+     "wd": 1,
+     "data": "2027-02-01",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1resjb",
+       "k": "QUA-003",
+       "nome": "Squat con fermo in basso",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1j26wa",
+       "k": "PET-004",
+       "nome": "Push-up declinato (piedi rialzati)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 13,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1smz8b",
+       "k": "DOR-007",
+       "nome": "Nuotatore",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv15dx7c",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 60,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv1plcif",
+     "nome": "Giorno B",
+     "wd": 3,
+     "data": "2027-02-03",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv1rzr0q",
+       "k": "GLU-014",
+       "nome": "Stacco a una gamba a corpo libero",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 14,
+       "ripMax": 16,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1sl0io",
+       "k": "SPA-004",
+       "nome": "Pike push-up con eccentrica lenta",
+       "gruppi": [
+        "spalle"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv153axz",
+       "k": "DOR-008",
+       "nome": "Angelo nella neve prono",
+       "gruppi": [
+        "dorso"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1jvbja",
+       "k": "CORE-019",
+       "nome": "RKC plank",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 60,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    },
+    {
+     "id": "mxee9bv15y237",
+     "nome": "Giorno C",
+     "wd": 5,
+     "data": "2027-02-05",
+     "fatta": false,
+     "esercizi": [
+      {
+       "id": "mxee9bv117np5",
+       "k": "QUA-008",
+       "nome": "Affondo camminato",
+       "gruppi": [
+        "quadricipiti"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1xsoxm",
+       "k": "PET-006",
+       "nome": "Push-up diamante (presa stretta)",
+       "gruppi": [
+        "petto"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv1g24bk",
+       "k": "GLU-003",
+       "nome": "Ponte a una gamba",
+       "gruppi": [
+        "glutei"
+       ],
+       "unita": "rip",
+       "serie": 4,
+       "ripMin": 11,
+       "ripMax": 17,
+       "sec": null,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      },
+      {
+       "id": "mxee9bv186kl4",
+       "k": "CORE-015",
+       "nome": "Hollow body hold",
+       "gruppi": [
+        "core"
+       ],
+       "unita": "sec",
+       "serie": 4,
+       "ripMin": null,
+       "ripMax": null,
+       "sec": 70,
+       "kg": null,
+       "pct": null,
+       "rec": 90,
+       "rir": 2,
+       "note": "",
+       "fase": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calcoli": {
+  "sedute": [
+   {
+    "nome": "Giorno A",
+    "wd": 1,
+    "minuti": 40,
+    "kcal": 250
+   },
+   {
+    "nome": "Giorno B",
+    "wd": 3,
+    "minuti": 40,
+    "kcal": 250
+   },
+   {
+    "nome": "Giorno C",
+    "wd": 5,
+    "minuti": 41,
+    "kcal": 256
+   }
+  ],
+  "serie_settimanali": {
+   "petto": 8,
+   "dorso": 8,
+   "spalle": 4,
+   "quadricipiti": 8,
+   "glutei": 8,
+   "core": 12
+  },
+  "frequenza": {
+   "petto": 2,
+   "dorso": 2,
+   "spalle": 1,
+   "quadricipiti": 2,
+   "glutei": 2,
+   "core": 3
+  },
+  "kcal_settimana": 756,
+  "fonte_kcal": "MET da analisi-core.js (circuito/pesi, RPE 7), peso 75 kg"
+ },
+ "avvisi": [],
+ "esempio": true
+}
