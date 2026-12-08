@@ -1,0 +1,7 @@
+{
+  "minuti_seduta": 60,
+  "giorni_liberi": [1, 2, 3, 4, 5, 6],
+  "modello": "lineare",
+  "scarico": 4,
+  "note": "Valori di partenza per ogni scheda nuova; il profilo dell'atleta ha la precedenza."
+}

@@ -36,3 +36,17 @@ App installabile (PWA): si aggiunge alla schermata Home, si apre a tutto schermo
 - `icons/` — logo e icone
 
 Per pubblicarla: Settings → Pages → Deploy from a branch → `main` / root.
+
+## Schede pubblicate dal repository
+
+Le schede di allenamento si possono preparare con un assistente IA e pubblicare nel sito senza toccare l'app: l'assistente sceglie gli esercizi, un programma calcola il resto.
+
+- `schede.html` — pagina **Schede** (si apre da Profilo): elenco, dettaglio con calendario, scheda **Carica** (token GitHub) e **pacchetto per l'IA**
+- `inbox/` — qui si carica il json «grezzo» della scheda; la GitHub Action (`.github/workflows/pubblica.yml`) lo elabora e lo toglie
+- `dati/` — `atleti.json` (profili, attrezzatura, cose da evitare), `preferenze.json`, `config.json`, `schede/<id>.json` (schede complete) e `index.json` (generato)
+- `backup/` — copie di ogni scheda in JSON, Markdown, Excel (.xls), calendario (.ics) e HTML
+- `tools/schede.js`, `tools/pubblica.js` — validazione, calcoli e pubblicazione; riusano `programma-core.js`, `analisi-core.js` e `hift-method-core.js`
+- `tools/versione.js` — porta avanti la versione dell'app (`version.json` e `data-version`): da lanciare dopo ogni modifica al sito
+- `docs/SCHEMA.md`, `docs/ISTRUZIONI-PROGETTO.md`, `docs/esempio-grezzo.json` — formato e istruzioni per l'assistente
+
+Da computer: `node tools/pubblica.js scheda.json` (poi `git add -A`, commit e push); `--forza` pubblica anche con problemi gravi. Non modificare a mano `dati/index.json` e `backup/`.

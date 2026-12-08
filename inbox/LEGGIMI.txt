@@ -1,0 +1,4 @@
+Metti qui il file json di una nuova scheda (formato in docs/SCHEMA.md).
+Appena lo carichi, GitHub lo elabora da solo: calcola calendario, durate, serie settimanali e calorie,
+controlla la scheda, crea i backup (Excel, calendario, Markdown, HTML), aggiorna il sito e toglie il file da qui.
+Se c'è un problema, qui resta il file e accanto compare <nome>.errori.txt.

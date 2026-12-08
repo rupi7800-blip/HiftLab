@@ -1,0 +1,33 @@
+{
+  "id": "esempio-settimana",
+  "esempio": true,
+  "titolo": "Scheda di esempio: ipertrofia a corpo libero, 3 giorni",
+  "atleta": "esempio",
+  "obiettivo": "ipertrofia",
+  "livello": 2,
+  "settimane": 8,
+  "inizio": "2026-12-14",
+  "modello": "lineare",
+  "scarico": 4,
+  "note": "Esempio del formato: serve solo a mostrare il sito. Eliminalo quando carichi le schede vere.",
+  "giorni": [
+    { "wd": 1, "nome": "Giorno A", "esercizi": [
+      { "id": "QUA-003" },
+      { "id": "PET-004", "serie": 4, "rip": [8, 12] },
+      { "id": "DOR-007" },
+      { "id": "CORE-015", "sec": 30 }
+    ] },
+    { "wd": 3, "nome": "Giorno B", "esercizi": [
+      { "id": "GLU-014", "rip": [8, 10] },
+      { "id": "SPA-004" },
+      { "id": "DOR-008" },
+      { "id": "CORE-019", "sec": 30 }
+    ] },
+    { "wd": 5, "nome": "Giorno C", "esercizi": [
+      { "id": "QUA-008" },
+      { "id": "PET-006" },
+      { "id": "GLU-003" },
+      { "id": "CORE-015", "sec": 40 }
+    ] }
+  ]
+}

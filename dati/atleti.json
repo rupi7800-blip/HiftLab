@@ -1,0 +1,16 @@
+{
+  "atleti": [
+    {
+      "id": "esempio",
+      "nome": "Atleta di esempio",
+      "profilo": { "sesso": "m", "eta": 40, "peso_kg": 75, "altezza_cm": 175, "livello": 2, "obiettivo": "ipertrofia" },
+      "attrezzatura": ["Corpo libero", "TRX", "Rialzo", "Kettlebell", "Manubri", "Elastici"],
+      "evita": [],
+      "proteggere": [],
+      "giorni_liberi": [1, 3, 5],
+      "max_sedute": 4,
+      "minuti_seduta": 60,
+      "note": "Profilo di esempio: modificalo o aggiungi gli atleti veri."
+    }
+  ]
+}

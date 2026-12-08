@@ -1,0 +1,26 @@
+{
+ "schede": [
+  {
+   "id": "esempio-settimana",
+   "titolo": "Scheda di esempio: ipertrofia a corpo libero, 3 giorni",
+   "atleta": {
+    "id": "esempio",
+    "nome": "Atleta di esempio"
+   },
+   "obiettivo": "ipertrofia",
+   "livello": 2,
+   "inizio": "2026-12-14",
+   "settimane": 8,
+   "sedute_settimana": 3,
+   "esempio": true,
+   "file": "dati/schede/esempio-settimana.json",
+   "backup": {
+    "json": "backup/esempio-settimana.json",
+    "md": "backup/esempio-settimana.md",
+    "xls": "backup/esempio-settimana.xls",
+    "ics": "backup/esempio-settimana.ics",
+    "html": "backup/esempio-settimana.html"
+   }
+  }
+ ]
+}
